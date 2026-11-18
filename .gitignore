@@ -1,0 +1,8 @@
+# Binaries (root-anchored so cmd/<name> directories are never ignored)
+/kestrel
+/mock-vllm
+/bench
+*.exe
+*.test
+*.out
+coverage.txt
